@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAD — худи oversize</title>
+<meta name="description" content="SAD — бренд худи oversize. Плотный хлопок, фирменный принт, три цвета, подарочная упаковка.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2218%22 fill=%22%230a0a0c%22/><text x=%2250%22 y=%2268%22 font-size=%2250%22 font-weight=%22900%22 font-style=%22italic%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Arial%22>S</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,800;0,900;1,900&family=Permanent+Marker&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e6e6ea;--ink:#0a0a0c;--mut:#6c6c76;--acc:#8b7bff;--lt:#f3f3f6;--line:rgba(0,0,0,.14)}
+@media(prefers-color-scheme:dark){:root{--bg:#121214;--ink:#f3f3f6;--mut:#9a9aa5;--line:rgba(255,255,255,.14)}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.35}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px clamp(16px,4vw,48px);position:sticky;top:0;background:var(--bg);z-index:9;border-bottom:1px solid var(--line)}
+.logo{font-weight:900;font-style:italic;font-size:30px;letter-spacing:-.02em}
+.logo b{color:var(--acc)}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;margin-left:22px}
+nav a:hover{color:var(--acc)}
+.intro{max-width:1100px;margin:auto;padding:54px clamp(16px,4vw,48px) 26px}
+.intro h1{font-size:clamp(34px,6vw,66px);font-weight:900;text-transform:uppercase;line-height:1}
+.intro h1 em{color:var(--acc);font-style:italic}
+.intro p{color:var(--mut);margin-top:14px;max-width:520px}
+.btn{display:inline-flex;gap:10px;align-items:center;margin-top:22px;background:var(--acc);color:#0a0a0c;padding:15px 30px;border-radius:40px;font-weight:800;text-decoration:none;font-size:15px}
+.btn:hover{filter:brightness(1.1)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:1100px;margin:auto;padding:20px clamp(16px,4vw,48px) 60px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.c{position:relative;aspect-ratio:3/4;overflow:hidden;padding:7cqw 7cqw;container-type:inline-size;color:#0a0a0c;background:linear-gradient(160deg,#f6f6f9,#d9d9df)}
+.c.dk{color:#fff;background:radial-gradient(circle at 70% 30%,#2b2b31,#0a0a0c 70%)}
+h2{font-size:9.5cqw;font-weight:900;text-transform:uppercase;line-height:1;position:relative;z-index:3}
+.sub{font-size:5.6cqw;font-weight:400;margin-top:3cqw;position:relative;z-index:3}
+.sp{position:absolute;color:var(--acc);font-size:11cqw;line-height:1;z-index:3}
+.hd{display:block;width:100%;height:auto;transition:transform .25s}
+.pos{position:absolute;z-index:2}
+.ic{display:flex;gap:3cqw;align-items:center;font-size:4.2cqw;font-weight:400;line-height:1.15}
+.ic svg{width:8cqw;height:8cqw;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.hand{font-family:'Permanent Marker',cursive;font-size:7cqw;line-height:1.1;position:relative;z-index:3}
+.pill{display:inline-block;border:1.5px solid currentColor;border-radius:3cqw;padding:1.6cqw 4cqw;font-size:4.4cqw;margin-top:4cqw}
+.arr{font-size:5cqw;opacity:.7}
+.lab{font-size:4cqw;text-align:center;line-height:1.1;position:absolute;z-index:3}
+.bag{background:linear-gradient(135deg,#2a2a30,#0c0c0e);border-radius:2cqw;display:grid;place-items:center;font-family:'Permanent Marker';color:#fff;font-size:11cqw;transform:rotate(4deg);box-shadow:0 2cqw 5cqw rgba(0,0,0,.35)}
+.sheet{background:#fff;border-radius:1cqw;transform:rotate(-6deg);display:grid;grid-template-columns:repeat(3,1fr);place-items:center;gap:1cqw;padding:2cqw;font-family:'Permanent Marker';font-size:5cqw;color:#0a0a0c;box-shadow:0 1.5cqw 4cqw rgba(0,0,0,.25)}
+.tagc{background:#0c0c0e;color:#fff;border-radius:1.5cqw;display:grid;place-items:center;font-family:'Permanent Marker';font-size:5cqw;transform:rotate(-8deg)}
+.fabric{position:absolute;inset:0;background:
+ radial-gradient(ellipse 60% 40% at 80% 20%,rgba(255,255,255,.18),transparent 60%),
+ radial-gradient(ellipse 70% 30% at 60% 55%,rgba(255,255,255,.1),transparent 60%),
+ linear-gradient(120deg,#1d1d21 0%,#050506 45%,#222227 65%,#08080a 100%)}
+.fabric::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 9cqw,rgba(255,255,255,.04) 9cqw 10cqw)}
+.chk{list-style:none;padding:0;margin-top:6cqw;position:relative;z-index:3}
+.chk li{display:flex;gap:3cqw;align-items:flex-start;font-size:4.6cqw;margin-bottom:3.2cqw;line-height:1.15}
+.chk svg{width:5cqw;height:5cqw;flex:none;fill:none;stroke:currentColor;stroke-width:2;margin-top:.5cqw}
+.pc{font-size:11cqw;font-weight:400;letter-spacing:.06em;line-height:1;color:#fff}
+.uline{height:1.2cqw;width:55%;background:var(--acc);border-radius:50%;margin-top:2cqw;transform:rotate(-3deg)}
+.cols button{all:unset;cursor:pointer;position:absolute;text-align:center;font-size:5cqw;bottom:6cqw;width:36%}
+.cols button:hover .hd,.cols button.on .hd{transform:translateY(-2cqw)}
+.cols button span{display:block;margin-top:3cqw}
+.qr{background:#fff;padding:1.8cqw;border-radius:2cqw;width:22cqw;height:22cqw}
+.qr i{display:block;width:100%;height:100%;background:conic-gradient(#000 25%,#fff 0 50%,#000 0 75%,#fff 0) 0 0/3.4cqw 3.4cqw}
+.go{display:flex;align-items:center;gap:3cqw;background:var(--acc);color:#0a0a0c;text-decoration:none;font-weight:600;border-radius:5cqw;padding:3.5cqw 5cqw;font-size:5cqw;line-height:1.1}
+.go:hover{filter:brightness(1.1)}
+section.cta{max-width:1100px;margin:auto;padding:0 clamp(16px,4vw,48px) 64px;text-align:center}
+section.cta h2{font-size:clamp(28px,5vw,52px);color:var(--ink)}
+.prices{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.p{background:#f3f3f6;color:#0a0a0c;padding:22px 32px;min-width:200px}
+.p b{font-size:30px;display:block}
+footer{text-align:center;padding:28px;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+footer a{color:var(--acc)}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="hb" viewBox="0 0 200 200">
+    <path d="M62 48 38 60 8 152l28 10 14-44v68h100v-68l14 44 28-10-30-92-24-12z" fill="currentColor"/>
+    <path d="M68 50q32-40 64 0-10 24-32 28-22-4-32-28z" fill="currentColor" stroke="var(--d)" stroke-width="2"/>
+    <path d="M80 52q20-22 40 0-8 16-20 18-12-2-20-18z" fill="var(--d)" opacity=".45"/>
+    <path d="M91 70v26M109 70v26" stroke="var(--d)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M66 142h68l8 30H58z" fill="none" stroke="var(--d)" stroke-width="2"/>
+  </symbol>
+  <symbol id="hbig" viewBox="0 0 200 200"><use href="#hb"/>
+    <text x="100" y="124" text-anchor="middle" transform="skewX(-10) translate(18 0)" font-family="Permanent Marker,cursive" font-size="42" fill="var(--t)">SAD</text>
+    <path d="M142 78v16M134 86h16" stroke="var(--t)" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="hsm" viewBox="0 0 200 200"><use href="#hb"/>
+    <text x="118" y="96" text-anchor="middle" transform="skewX(-10) translate(16 0)" font-family="Permanent Marker,cursive" font-size="15" fill="var(--t)">SAD</text></symbol>
+  <symbol id="gem" viewBox="0 0 24 24"><path d="M6 4h12l4 5-10 12L2 9zM2 9h20M9 4l-2 5 5 12 5-12-2-5"/></symbol>
+  <symbol id="fea" viewBox="0 0 24 24"><path d="M20 3C10 3 5 9 5 16v2M20 3c1 9-4 14-12 14M5 21l7-9"/></symbol>
+  <symbol id="tee" viewBox="0 0 24 24"><path d="M8 3 2 6l2 5 3-1v11h10V10l3 1 2-5-6-3q-4 3-8 0z"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><path d="M3 12l6 6L21 5"/></symbol>
+  <symbol id="web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c4 4 4 14 0 18M12 3c-4 4-4 14 0 18"/></symbol>
+</svg>
+
+<header>
+  <div class="logo">SAD<b>✦</b></div>
+  <nav><a href="#features">Худи</a><a href="#colors">Цвета</a><a href="#order">Заказать</a></nav>
+</header>
+
+<div class="intro">
+  <h1>Худи для тех,<br>кто выбирает <em>стиль</em></h1>
+  <p>SAD — oversize-худи из плотного хлопка с фирменным принтом. Три цвета, подарочная упаковка и стикеры в каждом заказе.</p>
+  <a class="btn" href="#order">Выбрать худи ›</a>
+</div>
+
+<main class="grid" id="features">
+
+  <!-- 1 -->
+  <article class="c dk">
+    <div style="font-size:23cqw;font-weight:900;font-style:italic;line-height:.9;letter-spacing:-.03em;position:relative;z-index:3">SAD</div>
+    <div style="font-size:5.4cqw;letter-spacing:.5em;font-style:italic;font-weight:600;position:relative;z-index:3">OVERSIZE</div>
+    <span class="sp" style="right:7cqw;top:6cqw">✦</span><span class="sp" style="left:34cqw;top:48cqw;font-size:14cqw;opacity:.8">✦</span>
+    <div class="pos" style="right:-14cqw;bottom:-6cqw;width:82%"><svg class="hd" style="color:#17171b;--d:rgba(255,255,255,.3);--t:#fff;filter:drop-shadow(0 0 5cqw rgba(139,123,255,.35))"><use href="#hbig"/></svg></div>
+    <div class="pos" style="left:7cqw;top:50cqw;font-size:5cqw;line-height:1.25;font-weight:600;width:40%">ХУДИ ДЛЯ ТЕХ, КТО ВЫБИРАЕТ СТИЛЬ</div>
+    <div class="pos" style="left:7cqw;bottom:7cqw;display:grid;gap:3.4cqw">
+      <div class="ic"><svg><use href="#gem"/></svg>Премиум<br>качество</div>
+      <div class="ic"><svg><use href="#fea"/></svg>Комфорт на<br>каждый день</div>
+      <div class="ic"><svg><use href="#tee"/></svg>Свободный<br>крой</div>
+      <span class="pill" style="margin-top:1cqw;width:max-content">100% ХЛОПОК</span>
+    </div>
+  </article>
+
+  <!-- 2 -->
+  <article class="c">
+    <h2>Полный<br>комплект</h2>
+    <div class="lab" style="left:7cqw;top:30cqw">Худи<br>oversize</div><div class="arr pos" style="left:12cqw;top:41cqw">↷</div>
+    <div class="pos" style="left:2cqw;top:38cqw;width:50%"><svg class="hd" style="color:#141416;--d:rgba(255,255,255,.3);--t:#fff"><use href="#hsm"/></svg></div>
+    <div class="lab" style="right:6cqw;top:30cqw">Фирменный<br>пакет</div>
+    <div class="bag pos" style="right:5cqw;top:43cqw;width:38%;height:42%">SAD</div>
+    <div class="lab" style="left:8cqw;bottom:41cqw">Стикеры<br>в подарок</div>
+    <div class="sheet pos" style="left:6cqw;bottom:7cqw;width:42%;height:30%"><span>SAD</span><span style="color:var(--acc)">✦</span><span>SAD</span><span>✦</span><span>SAD</span><span style="color:var(--acc)">✦</span></div>
+    <div class="lab" style="right:8cqw;bottom:41cqw">Брендовая<br>бирка</div>
+    <div class="tagc pos" style="right:12cqw;bottom:8cqw;width:20%;height:28%">SAD</div>
+  </article>
+
+  <!-- 3 -->
+  <article class="c">
+    <h2>Стильный<br>дизайн</h2>
+    <span class="sp" style="left:7cqw;top:42cqw;color:#0a0a0c;font-size:13cqw">✦</span><span class="sp" style="left:62cqw;top:30cqw;color:#0a0a0c;font-size:8cqw">✦</span>
+    <div class="pos" style="left:7cqw;top:40cqw;display:grid;gap:11cqw;color:#0a0a0c;padding-left:16cqw;padding-top:2cqw">
+      <div class="ic" style="margin-left:-1cqw">Уникальный<br>принт</div>
+      <div class="ic" style="margin-left:-16cqw"><svg><use href="#gem"/></svg>Не выцветает<br>после стирок</div>
+      <div class="ic" style="margin-left:-16cqw"><svg><use href="#tee"/></svg>Идеально<br>для любого<br>образа</div>
+    </div>
+    <div class="pos" style="right:-18cqw;top:30cqw;width:78%"><svg class="hd" style="color:#141416;--d:rgba(255,255,255,.3);--t:#fff"><use href="#hbig"/></svg></div>
+    <div class="hand pos" style="left:7cqw;bottom:6cqw;transform:rotate(-6deg);z-index:4;color:#0a0a0c">SAD —<br>больше, чем<br>просто худи</div>
+  </article>
+
+  <!-- 4 -->
+  <article class="c dk" style="color:#0a0a0c;background:#e8e8ec">
+    <div class="fabric" style="left:38%"></div>
+    <div style="position:relative;z-index:3;width:62%">
+      <h2>*Высокое качество материала</h2>
+      <ul class="chk" style="color:#0a0a0c">
+        <li><svg><use href="#ok"/></svg>100% хлопок</li>
+        <li><svg><use href="#ok"/></svg>Дышит и держит форму</li>
+        <li><svg><use href="#ok"/></svg>Мягкий и приятный к телу</li>
+        <li><svg><use href="#ok"/></svg>Плотность 360 г/м²</li>
+      </ul>
+    </div>
+    <div class="pos" style="left:7cqw;bottom:7cqw"><div class="pc" style="color:#0a0a0c">PREMIUM<br>COTTON</div><div class="uline"></div></div>
+  </article>
+
+  <!-- 5 -->
+  <article class="c" id="colors">
+    <h2>Три<br>цвета</h2>
+    <span class="sp" style="right:8cqw;top:4cqw;font-size:15cqw">✦</span><span class="sp" style="right:16cqw;top:20cqw;font-size:8cqw">✦</span>
+    <div class="sub" style="text-align:center;margin-top:7cqw;font-size:5.4cqw">Выбери свой<br>идеальный оттенок</div>
+    <div class="cols">
+      <button style="left:2cqw" data-c="#f2f2f2" data-d="rgba(0,0,0,.25)" data-t="#111"><svg class="hd" style="color:#f2f2f2;--d:rgba(0,0,0,.25);--t:#111"><use href="#hsm"/></svg><span>white</span></button>
+      <button class="on" style="left:32%;z-index:2"><svg class="hd" style="color:#141416;--d:rgba(255,255,255,.3);--t:#fff"><use href="#hsm"/></svg><span>black</span></button>
+      <button style="right:2cqw" data-c="#56565d" data-d="rgba(255,255,255,.3)" data-t="#fff"><svg class="hd" style="color:#56565d;--d:rgba(255,255,255,.3);--t:#fff"><use href="#hsm"/></svg><span>graphite</span></button>
+    </div>
+  </article>
+
+  <!-- 6 -->
+  <article class="c dk">
+    <h2>Премиум<br>подарок</h2>
+    <div class="sub" style="font-size:6cqw">Эксклюзивно<br>для ценителей</div>
+    <span class="sp" style="right:7cqw;top:6cqw;font-size:9cqw">✦</span>
+    <div class="pos" style="right:-8cqw;top:34cqw;width:62%;transform:rotate(-4deg)">
+      <div style="background:linear-gradient(135deg,#222228,#08080a);border:.6cqw solid #333;padding:3cqw;box-shadow:0 3cqw 8cqw rgba(0,0,0,.6)"><svg class="hd" style="color:#141416;--d:rgba(255,255,255,.3);--t:#fff"><use href="#hsm"/></svg></div>
+    </div>
+    <ul class="chk pos" style="left:7cqw;top:55cqw;width:36%;margin:0">
+      <li><svg><use href="#ok"/></svg>Готовый подарок для друзей и близких</li>
+      <li><svg><use href="#ok"/></svg>Стильная упаковка</li>
+    </ul>
+    <div class="pos" style="left:7cqw;right:7cqw;bottom:7cqw;display:flex;gap:4cqw;align-items:center">
+      <div class="qr"><i></i></div>
+      <a class="go" href="#order" style="flex:1"><svg style="width:8cqw;height:8cqw;fill:none;stroke:currentColor;stroke-width:1.5"><use href="#web"/></svg><span style="flex:1">Перейдите<br>на сайт</span>›</a>
+    </div>
+  </article>
+
+</main>
+
+<section class="cta" id="order">
+  <h2>Забирай свой SAD</h2>
+  <div class="prices">
+    <div class="p"><b>4 990 ₽</b>Худи SAD</div>
+    <div class="p"><b>5 990 ₽</b>Худи + подарочный бокс</div>
+  </div>
+  <a class="btn" href="https://t.me/your_username">Заказать в Telegram ›</a>
+</section>
+
+<footer>© 2026 SAD · <a href="https://github.com/your-username">GitHub</a></footer>
+
+<script>
+document.querySelectorAll('.cols button').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.cols button').forEach(function(x){x.classList.remove('on')});
+    b.classList.add('on');
+  });
+});
+</script>
+</body>
+</html>
